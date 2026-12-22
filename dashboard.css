@@ -1,0 +1,206 @@
+#etalva-dashboard {
+ --ink:#151922;--sub:#59657b;--blue:#2846ed;--line:#dee4ef;--soft:#f3f6ff;
+ color:var(--ink);font:14px/1.5 Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+ padding:22px clamp(4px,2.3vw,44px) 50px;container-type:inline-size;
+}
+body.woocommerce_page_etalva-connect #wpcontent{background:#f6f8fc}
+#etalva-dashboard *{box-sizing:border-box}
+#etalva-dashboard :is(h1,h2,h3,p,ol,li){margin:0;padding:0;color:inherit;font-family:inherit}
+#etalva-dashboard h1{font-size:clamp(26px,3vw,40px);letter-spacing:-.048em;font-weight:680;line-height:1.14;overflow-wrap:anywhere}
+#etalva-dashboard h2{font-size:19px;letter-spacing:-.035em;font-weight:650;line-height:1.35;display:flex;gap:8px;align-items:center}
+#etalva-dashboard h3{font-size:15px;margin-top:12px}
+#etalva-dashboard :is(p,small){color:var(--sub);font-size:13px;line-height:1.55}
+#etalva-dashboard p{margin:10px 0 18px}
+#etalva-dashboard small{display:block;font-size:12px}
+#etalva-dashboard svg{flex-shrink:0;vertical-align:middle}
+#etalva-dashboard :is(button,.ev-btn){display:inline-flex;justify-content:center;align-items:center;gap:7px;cursor:pointer;color:var(--ink);background:white;text-decoration:none;border:1px solid #d6deec;padding:9px 14px;border-radius:9px;line-height:1.4;font-family:inherit;font-size:13px;font-weight:600;min-height:38px;transition:background .16s,color .16s}
+#etalva-dashboard :is(button,.ev-btn):hover{background:var(--soft);color:var(--blue)}
+#etalva-dashboard :focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+#etalva-dashboard button:disabled{opacity:.48;cursor:default}
+#etalva-dashboard .ev-primary{color:white;background:var(--blue);border-color:var(--blue);box-shadow:0 3px 8px #2846ed19}
+#etalva-dashboard .ev-primary:hover{background:#1732c6;color:white}
+#etalva-dashboard .ev-danger{color:#af202b;border-color:#f1c4cb}
+#etalva-dashboard .ev-danger:hover{color:white;background:#af202b}
+#etalva-dashboard :is(.ev-line,.ev-top,.ev-brand,.ev-heading,.ev-sub,.ev-tabs,.ev-badge,.ev-tools,.ev-foot,.ev-cat,.ev-report,.ev-notice,.ev-setting,.ev-segments){display:flex;align-items:center;gap:10px}
+#etalva-dashboard .ev-top{color:var(--sub);font-size:14px;font-weight:550;gap:15px}
+#etalva-dashboard .ev-top a{margin-left:auto}
+#etalva-dashboard .ev-brand{font-size:26px;letter-spacing:-1.3px;color:var(--ink);font-weight:780;gap:6px}
+#etalva-dashboard .ev-brand svg{color:var(--blue)}
+#etalva-dashboard .ev-divider{width:1px;height:22px;background:#cbd4e3}
+#etalva-dashboard .ev-heading{margin:32px 0 20px;justify-content:space-between;flex-wrap:wrap;gap:18px}
+#etalva-dashboard .ev-line{flex-wrap:wrap}
+#etalva-dashboard .ev-sub{color:var(--sub);font-size:13px;margin-top:7px;flex-wrap:wrap}
+#etalva-dashboard .ev-sub span+span{display:flex;align-items:center;gap:5px;border-left:1px solid #ccd4e3;padding-left:11px}
+#etalva-dashboard .ev-badge{font-size:12px;font-weight:650;padding:3px 10px;border-radius:20px;background:#dcf6e8;color:#087548;gap:6px}
+#etalva-dashboard .ev-badge:before{content:"";width:6px;height:6px;border-radius:100%;background:currentColor}
+#etalva-dashboard .ev-muted{color:var(--sub);background:#e5e9f3}
+#etalva-dashboard .ev-ok{color:#087548}
+#etalva-dashboard .ev-tabs{overflow-x:auto;margin-bottom:22px;border-bottom:1px solid var(--line);gap:22px}
+#etalva-dashboard .ev-tabs button{flex-shrink:0;background:none;color:var(--sub);border:0;border-radius:0;border-bottom:3px solid transparent;padding:12px 1px;outline-offset:-3px;font-size:14px}
+#etalva-dashboard .ev-tabs button[aria-pressed=true]{color:var(--blue);border-color:var(--blue)}
+#etalva-dashboard .ev-card{min-width:0;background:white;border:1px solid var(--line);border-radius:17px;box-shadow:0 2px 5px #24355304;padding:23px}
+#etalva-dashboard .ev-stats{display:grid;grid-template-columns:repeat(5,1fr);margin-bottom:20px;padding:20px 0}
+#etalva-dashboard .ev-stats>div{display:flex;align-items:center;padding:0 clamp(14px,2cqw,32px);gap:14px}
+#etalva-dashboard .ev-stats>div+div{border-left:1px solid var(--line)}
+#etalva-dashboard .ev-stats span{width:44px;height:44px;display:grid;place-items:center;border-radius:13px;color:var(--blue);background:#edf1ff}
+#etalva-dashboard .ev-stats strong{display:block;font-size:25px;letter-spacing:-1px;line-height:1.25}
+#etalva-dashboard .ev-stats small{font-size:13px;font-weight:500}
+#etalva-dashboard .ev-grid{display:grid;grid-template-columns:minmax(0,1fr) clamp(285px,26%,390px);gap:20px;align-items:start}
+#etalva-dashboard .ev-tools h2{margin-right:auto}
+#etalva-dashboard .ev-search{display:flex;align-items:center;gap:8px;padding:0 12px;color:var(--sub);border:1px solid #d6deec;border-radius:9px;max-width:100%}
+#etalva-dashboard .ev-search input{background:none;color:inherit;padding:0;border:0;box-shadow:none;height:36px;min-width:0;width:165px;font-size:13px}
+#etalva-dashboard .ev-segments{margin-top:20px;gap:5px;flex-wrap:wrap}
+#etalva-dashboard .ev-segments button,#etalva-dashboard .ev-cat button:first-child{border:none;color:var(--sub);padding:7px 11px;min-height:33px}
+#etalva-dashboard :is(.ev-cat,.ev-segments) button[aria-pressed=true]{background:#edf1ff;color:var(--blue)}
+#etalva-dashboard :is(.ev-cat,.ev-segments) b{font-size:12px;font-weight:600}
+#etalva-dashboard .ev-cat button:first-child{flex:1;text-align:left;justify-content:space-between;overflow-wrap:anywhere}
+#etalva-dashboard .ev-cat{margin-top:6px}
+#etalva-dashboard h2+.ev-cat{margin-top:16px}
+#etalva-dashboard .ev-cat+p{margin-bottom:0}
+#etalva-dashboard .ev-sync{margin-top:16px}
+#etalva-dashboard .ev-sync h2 svg{color:var(--blue)}
+#etalva-dashboard .ev-sync button,#etalva-dashboard aside.ev-card a{margin-top:15px}
+#etalva-dashboard .ev-table{margin:0 -23px}
+#etalva-dashboard .ev-row{display:grid;grid-template-columns:minmax(0,1fr) minmax(90px,21%) minmax(74px,16%) 90px;gap:10px;align-items:center;border-bottom:1px solid #e8ecf4;padding:11px 23px;font-size:13px}
+#etalva-dashboard .ev-row:has(input){grid-template-columns:18px minmax(0,1fr) minmax(90px,21%) minmax(74px,16%) 90px}
+#etalva-dashboard .ev-row>span:last-child{justify-self:end}
+#etalva-dashboard .ev-label{background:#f6f8fc;color:var(--sub);font-weight:600;min-height:42px;font-size:12px}
+#etalva-dashboard .ev-row input{margin:0;width:16px;height:16px;border-radius:4px;border-color:#bdc7dc;appearance:auto;accent-color:var(--blue)}
+#etalva-dashboard .ev-row input:before{display:none}
+#etalva-dashboard .ev-bulk{grid-column:2/-1;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#etalva-dashboard .ev-bulk button{min-height:27px;padding:4px 9px}
+#etalva-dashboard .ev-bulk strong{color:var(--blue);margin-right:auto}
+#etalva-dashboard .ev-picked{background:#f5f8ff}
+#etalva-dashboard .ev-publish{min-height:32px;padding:5px 11px;border-color:#d6deff;background:#f4f6ff;color:var(--blue)}
+#etalva-dashboard .ev-publish:hover{background:var(--blue);color:white}
+#etalva-dashboard dialog h2{overflow-wrap:anywhere}
+#etalva-dashboard dialog .ev-line{justify-content:flex-end}
+#etalva-dashboard .ev-item{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none;min-width:0}
+#etalva-dashboard .ev-item[href]:hover{color:var(--blue)}
+#etalva-dashboard .ev-item span{flex:none;display:grid;place-items:center;border-radius:10px;background:#f2f4f8;width:48px;height:48px;color:#8896ac}
+#etalva-dashboard .ev-item img{width:44px;height:44px;object-fit:contain;border-radius:7px}
+#etalva-dashboard .ev-item b,#etalva-dashboard .ev-col{overflow-wrap:anywhere}
+#etalva-dashboard .ev-item b svg{color:#7888a1;margin-left:5px}
+#etalva-dashboard em{font-size:12px;font-weight:600;font-style:normal;background:#f0f2f7;padding:4px 10px;border-radius:22px;color:#556077}
+#etalva-dashboard .ev-foot{padding-top:17px;font-size:12px;color:var(--sub)}
+#etalva-dashboard .ev-foot span{margin-right:auto}
+#etalva-dashboard :is(.ev-foot,li,.ev-notice) button{min-height:30px;padding:5px}
+#etalva-dashboard .ev-switch{padding:3px;border:0;border-radius:20px;width:36px;min-height:20px;height:20px;flex:none;background:#a7b2c6;justify-content:start}
+#etalva-dashboard .ev-switch span{background:white;width:14px;height:14px;border-radius:100%;transition:transform .2s}
+#etalva-dashboard .ev-switch[aria-checked=true]{background:var(--blue)}
+#etalva-dashboard .ev-switch[aria-checked=true] span{transform:translateX(16px)}
+#etalva-dashboard .ev-setting{padding:19px 0;justify-content:space-between;border-bottom:1px solid var(--line)}
+#etalva-dashboard .ev-fields,#etalva-dashboard .ev-columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:20px 0}
+#etalva-dashboard .ev-fields label{display:grid;gap:6px;font-weight:600;font-size:13px}
+#etalva-dashboard .ev-fields label:last-child{grid-column:1/-1}
+#etalva-dashboard .ev-fields :is(input,select){width:100%;min-height:40px;border-color:#cbd4e3;border-radius:8px;max-width:none}
+#etalva-dashboard .ev-designer{display:grid;grid-template-columns:minmax(0,1fr) minmax(240px,40%);gap:24px;align-items:start;margin-block:8px}
+#etalva-dashboard .ev-swatches{display:grid;grid-template-columns:repeat(auto-fit,minmax(126px,1fr));gap:12px;margin:12px 0 20px}
+#etalva-dashboard :is(.ev-color,.ev-range){font-size:13px;font-weight:550}
+#etalva-dashboard .ev-color>div{display:flex;align-items:center;border:1px solid #cbd4e3;border-radius:9px;padding:5px 8px;margin-top:5px;background:white}
+#etalva-dashboard .ev-color>div:focus-within{border-color:var(--blue);box-shadow:0 0 0 2px #2846ed18}
+#etalva-dashboard .ev-color input{padding:0;min-width:0;min-height:0;height:28px;border:0;outline:none;box-shadow:none;background:none;margin:0}
+#etalva-dashboard .ev-color input[type=color]{cursor:pointer;width:28px;flex:none;margin-right:8px}
+#etalva-dashboard .ev-color input::-webkit-color-swatch-wrapper{padding:0}
+#etalva-dashboard .ev-color input::-webkit-color-swatch{border:1px solid #0001;border-radius:6px}
+#etalva-dashboard .ev-color input[type=text]{width:100%;font:13px monospace}
+#etalva-dashboard .ev-range{display:grid;grid-template-columns:1fr auto;gap:6px;margin-bottom:12px}
+#etalva-dashboard .ev-range output{font-variant-numeric:tabular-nums;color:var(--sub)}
+#etalva-dashboard .ev-range input{grid-column:1/-1;width:100%;accent-color:var(--blue);margin:0}
+#etalva-dashboard .ev-sample{position:sticky;top:50px;border-radius:14px;padding:14px;background:#f5f7fb;text-align:center}
+#etalva-dashboard .ev-sample .ev-segments{justify-content:center;margin:0 0 14px}
+#etalva-dashboard .ev-sample .ev-segments button{font-size:12px;padding:6px}
+#etalva-dashboard .ev-sample{min-width:0}
+#etalva-dashboard .ev-example iframe{width:100%;height:200px;border:0}
+#etalva-dashboard .ev-example iframe[hidden]{display:none}
+#etalva-dashboard .ev-example strong button{padding:4px;min-height:28px;background:transparent;color:inherit}
+#etalva-dashboard .ev-example footer button{margin-left:auto;border:none;padding:9px 12px;font-size:12px}
+#etalva-dashboard .ev-example .ev-fit-product{justify-content:center;overflow-wrap:anywhere}
+#etalva-dashboard .ev-example .ev-fit-product img{width:32px;height:32px}
+#etalva-dashboard .ev-example{overflow:hidden;box-shadow:0 5px 14px #1c285810;margin-bottom:12px}
+#etalva-dashboard .ev-example>div{height:200px;display:grid;place-items:center;align-content:center;gap:18px}
+#etalva-dashboard .ev-example img{width:80%;height:160px;object-fit:contain}
+#etalva-dashboard .ev-example :is(footer,strong){display:flex;justify-content:space-between;align-items:center;padding:12px;font-size:12px;flex-wrap:wrap;gap:6px}
+#etalva-dashboard .ev-example span{font-size:12px;font-weight:600;padding:10px 15px}
+#etalva-dashboard .ev-example footer span{margin-left:auto}
+#etalva-dashboard .ev-example b{font-size:23px;letter-spacing:-.04em}
+@container(max-width:680px){
+ #etalva-dashboard .ev-designer{grid-template-columns:1fr}
+ #etalva-dashboard .ev-sample{position:static;grid-row:1}
+}
+#etalva-dashboard code{display:block;overflow-wrap:anywhere;padding:12px;margin-bottom:10px}
+#etalva-dashboard li{display:flex;align-items:center;gap:6px;margin-top:9px;padding:9px;color:var(--sub);border:1px solid var(--line);border-radius:10px;font-size:13px}
+#etalva-dashboard li[draggable=true]{cursor:grab}
+#etalva-dashboard li :is(b,button:first-of-type:not(:has(svg))){flex:1;text-align:left;overflow-wrap:anywhere;justify-content:start;color:var(--ink);background:none;border:0}
+#etalva-dashboard li.ev-chosen{background:var(--soft);border-color:#a6b4ff}
+#etalva-dashboard .ev-grid.ev-embed{grid-template-columns:minmax(320px,31%) minmax(0,1fr)}
+#etalva-dashboard #etalva-embed-preview{grid-column:2;grid-row:1/3}
+#etalva-dashboard .ev-embed ol{counter-reset:step;margin:14px 0 20px}
+#etalva-dashboard .ev-embed li{display:block;position:relative;line-height:1.6;border:0;padding:2px 0 2px 36px;margin-top:14px;counter-increment:step}
+#etalva-dashboard .ev-embed li::before{content:counter(step);position:absolute;top:0;left:0;background:var(--soft);color:var(--blue);width:25px;line-height:25px;border-radius:50%;text-align:center;font-weight:650}
+#etalva-dashboard .ev-embed strong{color:var(--ink)}
+#etalva-dashboard .ev-embed code{border:1px solid var(--line);background:var(--soft);border-radius:9px;color:var(--ink);margin:0}
+#etalva-dashboard .ev-embed input[type=range]{accent-color:var(--blue)}
+#etalva-dashboard .ev-preview iframe{width:100%;border:none;height:clamp(435px,67vh,900px);margin-top:18px;border-radius:10px;background:var(--soft)}
+#etalva-dashboard .ev-preview h2{margin-right:auto}
+#etalva-dashboard .ev-empty{padding:48px 18px;text-align:center;color:var(--sub)}
+#etalva-dashboard .ev-report,#etalva-dashboard .ev-wait{margin:15px 0;padding:18px}
+#etalva-dashboard .ev-notice{position:fixed;bottom:28px;left:50%;transform:translateX(-50%);background:#0b714d;color:white;border-radius:12px;padding:12px 15px;box-shadow:0 8px 28px #0a194330;z-index:99999;width:max-content;max-width:90vw}
+#etalva-dashboard .ev-notice button{color:white;background:none;border:0}
+#etalva-dashboard .ev-error{background:#ac283a}
+#etalva-dashboard dialog{width:420px;max-width:92vw;border:none;border-radius:18px;padding:26px;color:var(--ink)}
+#etalva-dashboard dialog::backdrop{background:#10173066}
+@container(max-width:965px){
+ #etalva-dashboard .ev-grid.ev-embed{grid-template-columns:minmax(0,1fr)}
+ #etalva-dashboard #etalva-embed-preview{grid-column:1;grid-row:2}
+ #etalva-dashboard .ev-grid{grid-template-columns:1fr}
+ #etalva-dashboard .ev-stats{grid-template-columns:1fr 1fr;row-gap:18px}
+ #etalva-dashboard .ev-stats>div:nth-child(odd){border:0}
+}
+@container(max-width:650px){
+ #etalva-dashboard .ev-fields,#etalva-dashboard .ev-columns{grid-template-columns:1fr}
+ #etalva-dashboard .ev-top{font-size:0;gap:0}
+ #etalva-dashboard .ev-divider,#etalva-dashboard .ev-col{display:none}
+ #etalva-dashboard .ev-card:not(.ev-stats){padding:15px}
+ #etalva-dashboard .ev-table{margin:0 -15px}
+ #etalva-dashboard .ev-row{padding:11px 12px;gap:6px;grid-template-columns:minmax(0,1fr) 61px 60px;font-size:12px}
+ #etalva-dashboard .ev-row:has(input){grid-template-columns:17px minmax(0,1fr) 60px 68px}
+ #etalva-dashboard .ev-publish{padding:6px 9px;font-size:12px}
+ #etalva-dashboard .ev-bulk{gap:6px}
+ #etalva-dashboard .ev-bulk button{min-height:34px;font-size:12px}
+ #etalva-dashboard .ev-stats>div{gap:8px;padding:0 8px}
+ #etalva-dashboard .ev-stats span{width:32px;height:32px;flex-shrink:0}
+ #etalva-dashboard .ev-stats small{font-size:11px}
+ #etalva-dashboard .ev-search{order:3;width:100%}
+ #etalva-dashboard .ev-search input{width:100%}
+ #etalva-dashboard .ev-item{gap:6px}
+ #etalva-dashboard .ev-item span,#etalva-dashboard .ev-item img{width:32px;height:32px}
+ #etalva-dashboard .ev-item b svg{display:none}
+ #etalva-dashboard .ev-segments button{padding:5px 6px;font-size:12px}
+ #etalva-dashboard .ev-heading button{font-size:12px;padding:8px}
+ #etalva-dashboard .ev-tabs{gap:15px}
+ #etalva-dashboard .ev-brand{font-size:22px}
+ #etalva-dashboard .ev-top a{padding:7px}
+ #etalva-dashboard em{font-size:11px;padding:3px 6px}
+}
+
+@container(max-width:1120px){
+ #etalva-dashboard .ev-stats>div{padding:0 13px;gap:9px}
+ #etalva-dashboard .ev-stats small{font-size:12px}
+}
+@container(max-width:965px){
+ #etalva-dashboard .ev-stats>div:last-child{grid-column:1/-1}
+ #etalva-dashboard .ev-stats>div:last-child>div{display:flex;align-items:center;gap:9px}
+ #etalva-dashboard .ev-stats>div:last-child strong{font-size:17px}
+}
+@container(max-width:460px){
+ #etalva-dashboard .ev-label:has(.ev-bulk)>input{align-self:start;margin-top:9px}
+ #etalva-dashboard .ev-bulk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+ #etalva-dashboard .ev-bulk button{padding:4px}
+ #etalva-dashboard .ev-bulk button:last-child{grid-area:1/2;justify-self:end;padding-inline:12px}
+ #etalva-dashboard .ev-bulk button:nth-child(4):not(:last-child){grid-column:1/-1}
+ #etalva-dashboard .ev-stats>div{padding:0 8px;gap:8px}
+ #etalva-dashboard .ev-stats small{font-size:11px}
+}
+@media(prefers-reduced-motion:reduce){#etalva-dashboard *{transition:none!important}}
+

@@ -1,0 +1,68 @@
+#etalva-embed-preview{min-width:0;container-type:inline-size;--ep-edge:#dce3f0;--ep-blue:#2846ed;--ep-sub:#576580}
+#etalva-embed-preview .ep-bar,#etalva-embed-preview [role=group],#etalva-embed-preview .ep-caption{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+#etalva-embed-preview .ep-bar strong{margin-right:auto;font-size:16px;letter-spacing:-.03em}
+#etalva-embed-preview [role=group]{background:#f1f4fb;border-radius:11px;padding:3px;gap:2px}
+#etalva-embed-preview .ep-bar button{display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:32px;padding:6px 10px;font:inherit;font-weight:580;font-size:12px;border:1px solid transparent;border-radius:8px;cursor:pointer;background:transparent;color:var(--ep-sub)}
+#etalva-embed-preview .ep-bar button:is(:hover,[aria-pressed=true]){background:white;color:var(--ep-blue);box-shadow:0 1px 5px #14234d14}
+#etalva-embed-preview .ep-bar .ep-refresh{height:36px;width:36px;padding:0;border-color:var(--ep-edge)}
+#etalva-embed-preview .ep-bar .ep-copy{background:#f0f4ff;color:var(--ep-blue);min-height:36px}
+#etalva-embed-preview .ep-bar .ep-copy:enabled:hover{background:#e6edff}
+#etalva-embed-preview .ep-copy:not(.ep-undo) svg:last-of-type,#etalva-embed-preview .ep-copy.ep-undo svg:first-of-type{display:none}
+#etalva-embed-preview .ep-bar button:disabled{background:#f5f7fb;color:var(--ep-sub);opacity:.7;cursor:default;box-shadow:none}
+#etalva-embed-preview .ep-bar svg{fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;width:16px;height:16px}
+#etalva-embed-preview .ep-sources{margin-top:12px;padding-top:12px;border-top:1px solid var(--ep-edge)}
+#etalva-embed-preview .ep-sources button[hidden]{display:none}
+#etalva-embed-preview .ep-note{font-size:12px;line-height:1.5;margin-right:auto;color:var(--ep-sub)}
+#etalva-embed-preview .ep-fields{display:grid;grid-template-columns:1fr 1fr;gap:8px 24px;margin:18px 0 12px}
+#etalva-embed-preview .ep-fields label{display:grid;grid-template-columns:1fr auto;gap:6px;margin:0;color:#1d2332;font-weight:580;font-size:13px}
+#etalva-embed-preview output{font-variant-numeric:tabular-nums;color:var(--ep-blue)}
+#etalva-embed-preview input[type=range]{width:100%;min-width:0;grid-column:1/-1;min-height:22px;cursor:pointer;margin:0;accent-color:var(--ep-blue)}
+#etalva-embed-preview .ep-surface{position:relative;padding:14px;background:radial-gradient(#d2daed 0.8px,transparent 0.9px) 0 0/11px 11px,#f4f6fb;border-radius:14px;border:1px solid var(--ep-edge);overflow:hidden;min-height:200px}
+#etalva-embed-preview .ep-canvas{position:relative}
+#etalva-embed-preview iframe{position:absolute;top:0;left:50%;display:block;box-sizing:border-box;max-width:none;border:none;transform-origin:top center;box-shadow:0 3px 12px #1527441f;background:white}
+#etalva-embed-preview .ep-state:not([hidden]){display:grid;position:absolute;inset:0;place-items:center;text-align:center;padding:24px;font-size:13px;color:var(--ep-sub)}
+#etalva-embed-preview .ep-caption{margin-top:12px;font-size:12px;justify-content:space-between;color:var(--ep-sub)}
+#etalva-embed-preview .ep-dimensions{font-variant-numeric:tabular-nums;white-space:nowrap}
+#etalva-embed-preview iframe{box-sizing:border-box}
+#etalva-embed-preview details.ep-options{margin:0;background:#f7f9fe;border:1px solid var(--ep-edge);border-radius:11px;padding:0 14px}
+#etalva-embed-preview .ep-options summary{font-size:13px;font-weight:600;cursor:pointer;padding:11px 0}
+#etalva-embed-preview .ep-choices{display:grid;gap:12px 14px;grid-template-columns:repeat(auto-fit,minmax(112px,1fr));border-block:1px solid var(--ep-edge);padding:14px 0}
+#etalva-embed-preview .ep-style{display:flex;gap:16px;align-items:center;justify-content:flex-end;flex-wrap:wrap}
+#etalva-embed-preview :is(.ep-choices,.ep-style) label{display:flex;align-items:center;margin:0;gap:7px;font-weight:500;font-size:12px;cursor:pointer;color:#1d2332}
+#etalva-embed-preview input[role=switch]{appearance:none;margin:0;box-shadow:none;flex:none;cursor:pointer;width:28px;height:17px;min-height:0;padding:0;border:none;border-radius:20px;background:radial-gradient(circle 5.5px at 8.5px 50%,white 95%,transparent 100%) #8692a8}
+#etalva-embed-preview input[role=switch]:checked{background:radial-gradient(circle 5.5px at 19.5px 50%,white 95%,transparent 100%) var(--ep-blue)}
+#etalva-embed-preview input[role=switch]::before{display:none}
+#etalva-embed-preview input[type=color]{appearance:none;width:29px;height:27px;padding:2px;border:1px solid #cdd7eb;border-radius:6px;background:white;cursor:pointer}
+#etalva-embed-preview .ep-save{display:flex;align-items:center;gap:8px;margin:12px 0 16px;flex-wrap:wrap;font-size:12px;color:var(--ep-sub)}
+#etalva-embed-preview .ep-save button{min-height:34px;font-size:12px;padding:7px 11px}
+#etalva-embed-preview .ep-save button:disabled{opacity:.55;cursor:default}
+#etalva-embed-preview .ep-save .ep-apply{background:var(--ep-blue);color:#fff;border:0}
+#etalva-embed-preview .ep-save .ep-apply:disabled{opacity:1;background:#eef2fa;color:#5c6982;cursor:default}
+#etalva-embed-preview .ep-save span{flex:1 1 155px;line-height:1.4}
+#etalva-embed-preview .ep-save span:empty{display:none}
+#etalva-embed-preview .ep-view[hidden]{display:none}
+#etalva-embed-preview .ep-view{justify-content:space-between;margin-bottom:10px}
+#etalva-embed-preview .ep-screen{font-size:12px;font-variant-numeric:tabular-nums;color:var(--ep-sub)}
+@container(max-width:590px){
+ #etalva-embed-preview .ep-note{width:100%}
+ #etalva-embed-preview .ep-bar .ep-copy{flex:1;padding-inline:4px}
+}
+@container(max-width:490px){
+ #etalva-embed-preview [role=group]{order:1;width:100%}
+ #etalva-embed-preview .ep-bar [data-device]{flex:1;padding-inline:3px}
+ #etalva-embed-preview .ep-view [role=group]{order:0}
+ #etalva-embed-preview .ep-view button{flex:1;padding-inline:3px}
+ #etalva-embed-preview .ep-screen{text-align:center;width:100%}
+}
+@container(max-width:300px){
+ #etalva-embed-preview .ep-bar :is([data-device],.ep-copy) svg{display:none}
+}
+@container(max-width:410px){
+ #etalva-embed-preview .ep-save{display:grid;grid-template-columns:1fr 1fr}
+ #etalva-embed-preview .ep-save :is(.ep-apply,span){grid-column:1/-1}
+}
+@container(max-width:450px){
+ #etalva-embed-preview .ep-style{justify-content:flex-start}
+ #etalva-embed-preview .ep-fields{grid-template-columns:1fr;margin-top:12px}
+ #etalva-embed-preview .ep-surface{padding:6px;min-height:100px}
+}
